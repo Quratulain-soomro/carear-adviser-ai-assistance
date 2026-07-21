@@ -1,0 +1,851 @@
+Job_Title,Location,Required_Skills,Experience_Level,Education,Salary_PKR
+UI/UX Designer,Peshawar,"Python, SQL",Executive,Bachelors,784248
+Web Developer,Peshawar,"Python, Machine Learning",Executive,Bachelors,681977
+Project Manager,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,223243
+UI/UX Designer,Lahore,"Python, AWS, Pandas",Senior,Bachelors,401818
+Data Scientist,Peshawar,"Java, Spring",Mid-Level,Masters,154393
+Project Manager,Peshawar,"Java, Spring",Mid-Level,Bachelors,130956
+Project Manager,Lahore,"Python, Machine Learning",Entry-Level,Bachelors,104516
+UI/UX Designer,Lahore,"Agile, Scrum, Excel",Senior,Bachelors,251893
+Software Engineer,Peshawar,"Figma, Adobe XD",Entry-Level,Bachelors,86069
+Data Scientist,Lahore,"Python, AWS, Pandas",Senior,Masters,346907
+UI/UX Designer,Peshawar,"Python, AWS, Pandas",Senior,Diploma,421946
+Data Scientist,Peshawar,"Java, Spring",Senior,Bachelors,349956
+Data Scientist,Faisalabad,"HTML, CSS, React",Entry-Level,Masters,119049
+Project Manager,Karachi,"Java, Spring",Mid-Level,Masters,227227
+Web Developer,Peshawar,"Figma, Adobe XD",Entry-Level,Bachelors,112492
+Data Scientist,Islamabad,"Agile, Scrum, Excel",Mid-Level,Diploma,214813
+Machine Learning Engineer,Karachi,"Agile, Scrum, Excel",Entry-Level,,92821
+Project Manager,Karachi,"HTML, CSS, React",Executive,Bachelors,609682
+Software Engineer,Karachi,"Python, AWS, Pandas",Mid-Level,Masters,238494
+Web Developer,Faisalabad,"Java, Spring",Mid-Level,Bachelors,151417
+Machine Learning Engineer,Peshawar,"Agile, Scrum, Excel",Mid-Level,Masters,208020
+Machine Learning Engineer,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,203639
+Software Engineer,Peshawar,"Python, Machine Learning",Mid-Level,Bachelors,185006
+Web Developer,Faisalabad,"Python, SQL",Mid-Level,Masters,214881
+Project Manager,Faisalabad,"Python, SQL",Executive,Bachelors,730444
+Data Analyst,Islamabad,"Python, SQL",Mid-Level,Bachelors,159454
+Web Developer,Faisalabad,"Python, AWS, Pandas",Executive,Masters,807171
+Software Engineer,Lahore,"Java, Spring",Senior,PhD,411205
+Machine Learning Engineer,Islamabad,"HTML, CSS, React",Entry-Level,Bachelors,105450
+Project Manager,Faisalabad,"Agile, Scrum, Excel",Executive,Bachelors,485525
+Web Developer,Karachi,"Python, Machine Learning",Entry-Level,Masters,81839
+Data Analyst,Lahore,"Figma, Adobe XD",Senior,Masters,290475
+Data Analyst,Lahore,"Python, Machine Learning",Mid-Level,Masters,206567
+Data Scientist,Lahore,"Figma, Adobe XD",Senior,Bachelors,346622
+Data Scientist,Islamabad,"Python, AWS, Pandas",Senior,Bachelors,438728
+UI/UX Designer,Faisalabad,"Java, Spring",Senior,Bachelors,385705
+Software Engineer,Faisalabad,"Python, SQL",Senior,Masters,398376
+Web Developer,Karachi,"Java, Spring",Mid-Level,Bachelors,149432
+Web Developer,Karachi,"Python, AWS, Pandas",Entry-Level,Bachelors,105713
+UI/UX Designer,Lahore,"HTML, CSS, React",Mid-Level,Diploma,168617
+Machine Learning Engineer,Karachi,"HTML, CSS, React",Entry-Level,Bachelors,91455
+Machine Learning Engineer,Islamabad,"Python, AWS, Pandas",Mid-Level,,154217
+UI/UX Designer,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,140884
+Machine Learning Engineer,Lahore,"Agile, Scrum, Excel",Executive,Masters,793003
+Data Scientist,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,194960
+Web Developer,Islamabad,"Figma, Adobe XD",Senior,Bachelors,283040
+UI/UX Designer,Islamabad,"HTML, CSS, React",Entry-Level,Masters,97102
+Web Developer,Karachi,"HTML, CSS, React",Senior,Masters,328543
+Data Analyst,Faisalabad,"HTML, CSS, React",Executive,Masters,461962
+Data Scientist,Karachi,"Java, Spring",Mid-Level,Bachelors,182671
+Project Manager,Lahore,"HTML, CSS, React",Mid-Level,Masters,167111
+Data Scientist,Karachi,"Python, Machine Learning",Senior,Masters,402236
+UI/UX Designer,Islamabad,"Python, SQL",Entry-Level,Masters,73440
+Project Manager,Karachi,"HTML, CSS, React",Mid-Level,Masters,240592
+Data Analyst,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,
+UI/UX Designer,Peshawar,"Python, SQL",Entry-Level,Masters,82495
+Software Engineer,Karachi,"Java, Spring",Mid-Level,Bachelors,179993
+Web Developer,Faisalabad,"Figma, Adobe XD",Entry-Level,Bachelors,104948
+Data Analyst,Faisalabad,"Python, SQL",Entry-Level,Bachelors,108908
+Web Developer,Islamabad,"Figma, Adobe XD",Entry-Level,Bachelors,60922
+Machine Learning Engineer,Faisalabad,"Java, Spring",Executive,Bachelors,835350
+Software Engineer,Faisalabad,"Python, Machine Learning",Mid-Level,Bachelors,239279
+Software Engineer,Faisalabad,"Java, Spring",Executive,Bachelors,813154
+Data Analyst,Faisalabad,"Java, Spring",Mid-Level,Bachelors,206444
+Software Engineer,Lahore,"Figma, Adobe XD",Mid-Level,Masters,237509
+Project Manager,Lahore,"Python, AWS, Pandas",Mid-Level,PhD,181602
+Software Engineer,Islamabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,192045
+Web Developer,Karachi,"HTML, CSS, React",Entry-Level,Diploma,103395
+Web Developer,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,162222
+UI/UX Designer,Karachi,"Python, Machine Learning",Entry-Level,Bachelors,70006
+Web Developer,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,230012
+UI/UX Designer,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,231246
+Web Developer,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Masters,85939
+Project Manager,Faisalabad,"HTML, CSS, React",Entry-Level,Masters,109145
+UI/UX Designer,Peshawar,"Python, AWS, Pandas",Senior,Bachelors,267576
+Data Scientist,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,169420
+Machine Learning Engineer,Karachi,"Python, Machine Learning",Entry-Level,Bachelors,60203
+Data Analyst,Lahore,"Python, SQL",Executive,Bachelors,657348
+Web Developer,Peshawar,"Figma, Adobe XD",Entry-Level,Bachelors,75899
+Software Engineer,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,219319
+Web Developer,Lahore,"Python, AWS, Pandas",Executive,Masters,612002
+Software Engineer,Lahore,"Python, Machine Learning",Entry-Level,PhD,63748
+Machine Learning Engineer,Islamabad,"Python, Machine Learning",Entry-Level,Bachelors,99486
+Machine Learning Engineer,Islamabad,"Java, Spring",Entry-Level,PhD,111733
+Machine Learning Engineer,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,249593
+Software Engineer,Peshawar,"Java, Spring",Entry-Level,Bachelors,75228
+Web Developer,Karachi,"Java, Spring",Mid-Level,Bachelors,185942
+Machine Learning Engineer,Peshawar,"Figma, Adobe XD",Entry-Level,Masters,85183
+Project Manager,Faisalabad,"Java, Spring",Mid-Level,Diploma,240737
+UI/UX Designer,Islamabad,"Agile, Scrum, Excel",Executive,Masters,806742
+Software Engineer,Karachi,"HTML, CSS, React",Senior,Bachelors,324229
+Software Engineer,Karachi,"Python, SQL",Mid-Level,Masters,164036
+Web Developer,Faisalabad,"Python, Machine Learning",Mid-Level,Bachelors,137369
+Software Engineer,Faisalabad,"Agile, Scrum, Excel",Mid-Level,Masters,131795
+Software Engineer,Lahore,"Python, SQL",Mid-Level,Bachelors,190021
+Machine Learning Engineer,Islamabad,"Python, AWS, Pandas",Mid-Level,Bachelors,227205
+Web Developer,Islamabad,"Python, AWS, Pandas",Entry-Level,Bachelors,62103
+Machine Learning Engineer,Peshawar,"Python, AWS, Pandas",Senior,Masters,319922
+UI/UX Designer,Lahore,"Agile, Scrum, Excel",Mid-Level,Bachelors,149425
+UI/UX Designer,Lahore,"Agile, Scrum, Excel",Entry-Level,Masters,104535
+Machine Learning Engineer,Lahore,"Python, Machine Learning",Mid-Level,Bachelors,195139
+UI/UX Designer,Lahore,"HTML, CSS, React",Mid-Level,Masters,225232
+Web Developer,Islamabad,"Java, Spring",Senior,Masters,442888
+Data Analyst,Islamabad,"Python, AWS, Pandas",Senior,Masters,298785
+Machine Learning Engineer,Lahore,"Figma, Adobe XD",Senior,Bachelors,369963
+Project Manager,Peshawar,"HTML, CSS, React",Entry-Level,Bachelors,96940
+Project Manager,Karachi,"Figma, Adobe XD",Mid-Level,Bachelors,180294
+Software Engineer,Karachi,"Python, Machine Learning",Mid-Level,Masters,134719
+UI/UX Designer,Peshawar,"Python, Machine Learning",Entry-Level,Bachelors,
+Project Manager,Lahore,"Python, Machine Learning",Entry-Level,Bachelors,75623
+Software Engineer,Islamabad,"Python, SQL",Senior,Bachelors,266122
+Data Analyst,Karachi,"Figma, Adobe XD",Entry-Level,Bachelors,110357
+Web Developer,Faisalabad,"HTML, CSS, React",Mid-Level,Masters,173822
+Web Developer,Faisalabad,"HTML, CSS, React",Entry-Level,Bachelors,104799
+Web Developer,Peshawar,"Agile, Scrum, Excel",Entry-Level,Masters,98437
+Project Manager,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,95503
+Data Analyst,Karachi,"Python, AWS, Pandas",Executive,Bachelors,563218
+Project Manager,Lahore,"Agile, Scrum, Excel",Senior,,278633
+UI/UX Designer,Karachi,"Python, Machine Learning",Executive,Bachelors,557041
+Project Manager,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,212050
+Data Analyst,Peshawar,"Figma, Adobe XD",Entry-Level,Masters,93724
+Data Analyst,Faisalabad,"Python, Machine Learning",Mid-Level,Bachelors,138019
+UI/UX Designer,Lahore,"Python, SQL",Mid-Level,Masters,195426
+Data Analyst,Faisalabad,"Agile, Scrum, Excel",Senior,Bachelors,388442
+Data Analyst,Lahore,"Python, Machine Learning",Entry-Level,Bachelors,87081
+Web Developer,Faisalabad,"Python, Machine Learning",Mid-Level,Masters,231023
+UI/UX Designer,Islamabad,"Python, SQL",Entry-Level,Bachelors,97228
+Data Scientist,Islamabad,"Java, Spring",Mid-Level,Bachelors,138279
+Data Scientist,Islamabad,"HTML, CSS, React",Senior,Bachelors,345761
+Data Analyst,Islamabad,"Figma, Adobe XD",Mid-Level,Bachelors,182780
+Data Scientist,Karachi,"Python, AWS, Pandas",Mid-Level,Masters,142908
+Data Scientist,Islamabad,"Java, Spring",Mid-Level,Bachelors,181584
+Data Analyst,Peshawar,"Agile, Scrum, Excel",Mid-Level,Masters,246278
+Data Scientist,Peshawar,"Python, Machine Learning",Senior,Masters,354700
+Project Manager,Karachi,"Python, SQL",Senior,Bachelors,323984
+Software Engineer,Islamabad,"Python, SQL",Executive,PhD,567769
+UI/UX Designer,Islamabad,"HTML, CSS, React",Senior,Bachelors,299593
+Software Engineer,Islamabad,"Java, Spring",Mid-Level,Diploma,157663
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,242019
+Web Developer,Lahore,"HTML, CSS, React",Mid-Level,Masters,229708
+UI/UX Designer,Faisalabad,"Python, Machine Learning",Entry-Level,Bachelors,109053
+Data Analyst,Lahore,"HTML, CSS, React",Senior,Bachelors,336597
+Web Developer,Islamabad,"Figma, Adobe XD",Entry-Level,Masters,89179
+Software Engineer,Islamabad,"Python, SQL",Executive,Masters,735904
+Data Analyst,Faisalabad,"Python, SQL",Mid-Level,Bachelors,220260
+UI/UX Designer,Faisalabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,159791
+UI/UX Designer,Lahore,"Agile, Scrum, Excel",Mid-Level,Masters,149134
+Machine Learning Engineer,Peshawar,"Python, AWS, Pandas",Senior,Masters,389005
+Project Manager,Lahore,"Python, Machine Learning",Mid-Level,Diploma,167101
+Data Scientist,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,189443
+Web Developer,Faisalabad,"Java, Spring",Entry-Level,Diploma,112656
+Machine Learning Engineer,Karachi,"HTML, CSS, React",Mid-Level,Masters,177530
+Data Scientist,Faisalabad,"Python, AWS, Pandas",Entry-Level,Bachelors,
+Data Scientist,Karachi,"Python, Machine Learning",Senior,Bachelors,437620
+Data Analyst,Peshawar,"Agile, Scrum, Excel",Mid-Level,Masters,216143
+Data Scientist,Lahore,"HTML, CSS, React",Mid-Level,Masters,182653
+Project Manager,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,77642
+UI/UX Designer,Karachi,"HTML, CSS, React",Entry-Level,Bachelors,83993
+Machine Learning Engineer,Lahore,"Java, Spring",Senior,Diploma,414744
+Data Scientist,Faisalabad,"Python, Machine Learning",Entry-Level,Bachelors,117858
+Data Analyst,Islamabad,"HTML, CSS, React",Entry-Level,Bachelors,106287
+Project Manager,Karachi,"Figma, Adobe XD",Entry-Level,Bachelors,81188
+Software Engineer,Lahore,"Python, AWS, Pandas",Executive,Bachelors,522902
+UI/UX Designer,Karachi,"Python, SQL",Senior,Bachelors,251184
+UI/UX Designer,Karachi,"Figma, Adobe XD",Mid-Level,Bachelors,231362
+Machine Learning Engineer,Islamabad,"Figma, Adobe XD",Entry-Level,Bachelors,70776
+UI/UX Designer,Faisalabad,"Python, AWS, Pandas",Mid-Level,Masters,148807
+Data Scientist,Karachi,"Python, SQL",Senior,Bachelors,361361
+Data Analyst,Lahore,"Figma, Adobe XD",Mid-Level,Masters,189390
+UI/UX Designer,Peshawar,"HTML, CSS, React",Entry-Level,Masters,64478
+UI/UX Designer,Karachi,"HTML, CSS, React",Entry-Level,Bachelors,68210
+Software Engineer,Karachi,"HTML, CSS, React",Entry-Level,Masters,70922
+Software Engineer,Islamabad,"Python, SQL",Mid-Level,Bachelors,123558
+Web Developer,Faisalabad,"Figma, Adobe XD",Senior,Masters,399762
+Project Manager,Peshawar,"Python, SQL",Entry-Level,Bachelors,99850
+Data Scientist,Lahore,"HTML, CSS, React",Entry-Level,Masters,116984
+UI/UX Designer,Peshawar,"Python, AWS, Pandas",Entry-Level,Masters,98163
+UI/UX Designer,Lahore,"Figma, Adobe XD",Executive,Bachelors,600644
+Data Analyst,Faisalabad,"Figma, Adobe XD",Entry-Level,Bachelors,78642
+Web Developer,Lahore,"Agile, Scrum, Excel",Senior,Masters,299056
+Project Manager,Islamabad,"Agile, Scrum, Excel",Mid-Level,Masters,156966
+Web Developer,Islamabad,"Java, Spring",Mid-Level,Bachelors,153769
+Machine Learning Engineer,Islamabad,"Python, Machine Learning",Entry-Level,Masters,65741
+Project Manager,Islamabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,
+UI/UX Designer,Peshawar,"Python, SQL",Mid-Level,Masters,225423
+UI/UX Designer,Faisalabad,"Agile, Scrum, Excel",Senior,Bachelors,279793
+Project Manager,Lahore,"Java, Spring",Mid-Level,Masters,139229
+UI/UX Designer,Lahore,"Figma, Adobe XD",Mid-Level,Bachelors,195209
+Data Scientist,Islamabad,"Java, Spring",Entry-Level,Bachelors,110490
+Project Manager,Islamabad,"Figma, Adobe XD",Executive,Bachelors,651528
+Web Developer,Karachi,"Python, AWS, Pandas",Senior,Bachelors,433320
+Project Manager,Faisalabad,"Python, AWS, Pandas",Entry-Level,Bachelors,82164
+UI/UX Designer,Peshawar,"Figma, Adobe XD",Executive,Bachelors,
+Data Scientist,Lahore,"Python, Machine Learning",Mid-Level,Masters,212892
+Data Scientist,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,136806
+Machine Learning Engineer,Karachi,"Python, SQL",Senior,Bachelors,337902
+Web Developer,Lahore,"Python, SQL",Senior,Bachelors,409629
+Software Engineer,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,
+Software Engineer,Karachi,"Figma, Adobe XD",Entry-Level,Bachelors,112691
+Project Manager,Karachi,"Python, SQL",Mid-Level,Bachelors,175468
+Machine Learning Engineer,Faisalabad,"Python, Machine Learning",Executive,Bachelors,
+Data Analyst,Peshawar,"Figma, Adobe XD",Entry-Level,Bachelors,85613
+Project Manager,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,130589
+Machine Learning Engineer,Peshawar,"Python, SQL",Mid-Level,Bachelors,177221
+Web Developer,Lahore,"Python, SQL",Mid-Level,Bachelors,244855
+Web Developer,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,121657
+Web Developer,Karachi,"Python, SQL",Executive,Diploma,613991
+Web Developer,Faisalabad,"Figma, Adobe XD",Entry-Level,Bachelors,79610
+Web Developer,Lahore,"Python, AWS, Pandas",Entry-Level,Masters,106646
+Machine Learning Engineer,Peshawar,"Figma, Adobe XD",Entry-Level,Bachelors,99605
+Machine Learning Engineer,Lahore,"Figma, Adobe XD",Senior,,416964
+Data Scientist,Karachi,"HTML, CSS, React",Mid-Level,Masters,213078
+Software Engineer,Peshawar,"HTML, CSS, React",Entry-Level,Bachelors,118442
+UI/UX Designer,Islamabad,"Python, SQL",Senior,Diploma,366041
+Web Developer,Lahore,"Java, Spring",Senior,Bachelors,376202
+Data Analyst,Karachi,"Java, Spring",Senior,Bachelors,327606
+UI/UX Designer,Faisalabad,"HTML, CSS, React",Executive,Masters,501272
+Machine Learning Engineer,Peshawar,"Python, SQL",Entry-Level,Masters,110600
+Data Analyst,Lahore,"Java, Spring",Senior,Bachelors,356438
+Data Analyst,Lahore,"Python, SQL",Mid-Level,Bachelors,235295
+Data Analyst,Islamabad,"Python, SQL",Senior,Bachelors,301322
+Data Scientist,Islamabad,"Python, SQL",Senior,Bachelors,407550
+Machine Learning Engineer,Faisalabad,"Agile, Scrum, Excel",Senior,Masters,321042
+Data Analyst,Faisalabad,"Figma, Adobe XD",Mid-Level,Bachelors,178579
+Web Developer,Karachi,"Python, SQL",Entry-Level,Bachelors,60917
+Project Manager,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,188207
+Data Analyst,Faisalabad,"HTML, CSS, React",Executive,Bachelors,
+Data Scientist,Faisalabad,"Java, Spring",Executive,Bachelors,644824
+UI/UX Designer,Peshawar,"Figma, Adobe XD",Entry-Level,Masters,116579
+Machine Learning Engineer,Islamabad,"Python, AWS, Pandas",Entry-Level,Diploma,99104
+Data Scientist,Karachi,"Java, Spring",Entry-Level,Masters,78062
+Data Analyst,Islamabad,"Figma, Adobe XD",Senior,Bachelors,347628
+Machine Learning Engineer,Islamabad,"Python, AWS, Pandas",Senior,Masters,326946
+Project Manager,Faisalabad,"Java, Spring",Entry-Level,Masters,83470
+Data Analyst,Peshawar,"Figma, Adobe XD",Mid-Level,Masters,160031
+Data Scientist,Lahore,"Java, Spring",Senior,Bachelors,401542
+Software Engineer,Peshawar,"Java, Spring",Senior,Bachelors,
+Web Developer,Peshawar,"Python, AWS, Pandas",Mid-Level,Bachelors,178819
+UI/UX Designer,Islamabad,"Java, Spring",Mid-Level,Bachelors,163856
+Data Scientist,Peshawar,"Java, Spring",Mid-Level,Bachelors,153576
+Machine Learning Engineer,Karachi,"Python, AWS, Pandas",Entry-Level,Bachelors,77519
+Data Analyst,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,169028
+Web Developer,Karachi,"Python, SQL",Mid-Level,Masters,179807
+Data Analyst,Lahore,"Python, Machine Learning",Senior,Bachelors,307174
+Machine Learning Engineer,Islamabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,217783
+Data Analyst,Lahore,"Python, Machine Learning",Senior,Diploma,419292
+Software Engineer,Islamabad,"Python, Machine Learning",Entry-Level,PhD,81259
+Web Developer,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,160469
+Web Developer,Peshawar,"Python, SQL",Entry-Level,Diploma,61141
+Machine Learning Engineer,Faisalabad,"Figma, Adobe XD",Entry-Level,Bachelors,64627
+UI/UX Designer,Lahore,"Python, SQL",Senior,Diploma,315524
+Software Engineer,Peshawar,"Python, AWS, Pandas",Executive,Bachelors,834928
+Data Scientist,Islamabad,"Python, AWS, Pandas",Entry-Level,Bachelors,62690
+Data Analyst,Peshawar,"Python, SQL",Mid-Level,Bachelors,243658
+Project Manager,Karachi,"Java, Spring",Senior,Bachelors,303473
+Data Analyst,Peshawar,"HTML, CSS, React",Entry-Level,Bachelors,117433
+Data Analyst,Karachi,"Java, Spring",Mid-Level,Masters,151721
+Data Scientist,Peshawar,"HTML, CSS, React",Senior,Masters,264308
+Data Analyst,Karachi,"Figma, Adobe XD",Mid-Level,Bachelors,133704
+Software Engineer,Lahore,"HTML, CSS, React",Entry-Level,Bachelors,111009
+Software Engineer,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,122123
+Web Developer,Islamabad,"Python, AWS, Pandas",Senior,Masters,259837
+Machine Learning Engineer,Peshawar,"Python, Machine Learning",Mid-Level,Bachelors,229837
+UI/UX Designer,Faisalabad,"Python, AWS, Pandas",Entry-Level,Masters,113027
+Project Manager,Islamabad,"Python, AWS, Pandas",Senior,Bachelors,417896
+Data Analyst,Islamabad,"Python, Machine Learning",Entry-Level,Bachelors,102570
+Data Analyst,Karachi,"HTML, CSS, React",Senior,PhD,362651
+Data Scientist,Lahore,"HTML, CSS, React",Entry-Level,Bachelors,82439
+Machine Learning Engineer,Lahore,"Figma, Adobe XD",Executive,Bachelors,675687
+Software Engineer,Faisalabad,"Java, Spring",Mid-Level,Masters,121814
+Project Manager,Lahore,"Figma, Adobe XD",Mid-Level,Masters,198537
+Web Developer,Peshawar,"Java, Spring",Entry-Level,Bachelors,83559
+Software Engineer,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,136508
+Machine Learning Engineer,Faisalabad,"Python, Machine Learning",Senior,Bachelors,352166
+UI/UX Designer,Lahore,"Python, AWS, Pandas",Executive,,539353
+Web Developer,Peshawar,"Python, SQL",Mid-Level,Bachelors,233710
+UI/UX Designer,Karachi,"HTML, CSS, React",Mid-Level,Bachelors,
+Data Scientist,Faisalabad,"Java, Spring",Senior,Diploma,408744
+Data Scientist,Karachi,"Figma, Adobe XD",Senior,Bachelors,419489
+Data Analyst,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,197853
+UI/UX Designer,Karachi,"Java, Spring",Mid-Level,Bachelors,183768
+Machine Learning Engineer,Islamabad,"Figma, Adobe XD",Mid-Level,Masters,155739
+Project Manager,Islamabad,"HTML, CSS, React",Mid-Level,,154785
+Web Developer,Karachi,"Python, AWS, Pandas",Entry-Level,Bachelors,82250
+Software Engineer,Faisalabad,"HTML, CSS, React",Mid-Level,Masters,209335
+Machine Learning Engineer,Peshawar,"Agile, Scrum, Excel",Mid-Level,Bachelors,220719
+Machine Learning Engineer,Peshawar,"Python, SQL",Senior,Bachelors,300494
+Data Scientist,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,85530
+UI/UX Designer,Faisalabad,"Python, Machine Learning",Mid-Level,Bachelors,121609
+Data Analyst,Islamabad,"Java, Spring",Mid-Level,Bachelors,186253
+Data Analyst,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,205481
+Web Developer,Lahore,"Python, AWS, Pandas",Entry-Level,Bachelors,119546
+Data Scientist,Peshawar,"Figma, Adobe XD",Mid-Level,Bachelors,148141
+Machine Learning Engineer,Islamabad,"HTML, CSS, React",Mid-Level,Masters,150009
+Project Manager,Islamabad,"Agile, Scrum, Excel",Mid-Level,Diploma,247581
+Data Scientist,Karachi,"Agile, Scrum, Excel",Mid-Level,Masters,230966
+Web Developer,Peshawar,"Python, AWS, Pandas",Mid-Level,Masters,126782
+Web Developer,Faisalabad,"Agile, Scrum, Excel",Senior,Bachelors,375659
+Data Scientist,Islamabad,"Python, AWS, Pandas",Entry-Level,Diploma,111411
+Web Developer,Karachi,"Python, Machine Learning",Senior,Bachelors,257235
+Data Scientist,Faisalabad,"HTML, CSS, React",Mid-Level,Diploma,197154
+Software Engineer,Peshawar,"Java, Spring",Entry-Level,Diploma,76848
+Data Scientist,Islamabad,"Figma, Adobe XD",Entry-Level,Masters,106830
+UI/UX Designer,Faisalabad,"Java, Spring",Mid-Level,Diploma,226209
+Data Scientist,Faisalabad,"Python, Machine Learning",Senior,Bachelors,375849
+Web Developer,Faisalabad,"Figma, Adobe XD",Senior,Bachelors,329823
+UI/UX Designer,Islamabad,"Agile, Scrum, Excel",Senior,Bachelors,354215
+Web Developer,Islamabad,"Python, SQL",Mid-Level,Bachelors,232138
+Data Analyst,Lahore,"Python, Machine Learning",Mid-Level,Bachelors,170772
+Data Analyst,Peshawar,"Python, Machine Learning",Entry-Level,Masters,69076
+UI/UX Designer,Karachi,"HTML, CSS, React",Mid-Level,Diploma,160149
+Software Engineer,Faisalabad,"Java, Spring",Mid-Level,Bachelors,206700
+Data Analyst,Lahore,"Python, Machine Learning",Entry-Level,Masters,115571
+Data Scientist,Karachi,"Python, Machine Learning",Entry-Level,PhD,74715
+Web Developer,Lahore,"Agile, Scrum, Excel",Mid-Level,,205712
+Data Analyst,Islamabad,"Agile, Scrum, Excel",Senior,Diploma,373246
+Data Analyst,Faisalabad,"Figma, Adobe XD",Executive,Bachelors,639518
+Software Engineer,Karachi,"Python, AWS, Pandas",Executive,Diploma,633500
+UI/UX Designer,Karachi,"Python, AWS, Pandas",Mid-Level,Masters,159169
+UI/UX Designer,Karachi,"Python, SQL",Mid-Level,Bachelors,167947
+Machine Learning Engineer,Karachi,"Python, AWS, Pandas",Mid-Level,Bachelors,167224
+Software Engineer,Karachi,"HTML, CSS, React",Senior,,420956
+Data Scientist,Lahore,"Python, SQL",Entry-Level,Bachelors,
+UI/UX Designer,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,224501
+Web Developer,Islamabad,"Agile, Scrum, Excel",Senior,Masters,319322
+Software Engineer,Islamabad,"Python, AWS, Pandas",Mid-Level,Bachelors,223754
+Data Analyst,Islamabad,"Java, Spring",Mid-Level,Bachelors,210895
+Web Developer,Islamabad,"Agile, Scrum, Excel",Mid-Level,Masters,144816
+Web Developer,Lahore,"HTML, CSS, React",Entry-Level,,95179
+Data Analyst,Peshawar,"Agile, Scrum, Excel",Mid-Level,Bachelors,170705
+Software Engineer,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,181922
+Data Analyst,Karachi,"HTML, CSS, React",Entry-Level,Bachelors,85338
+Machine Learning Engineer,Peshawar,"HTML, CSS, React",Entry-Level,PhD,86899
+Web Developer,Islamabad,"Figma, Adobe XD",Senior,Bachelors,259943
+Project Manager,Peshawar,"HTML, CSS, React",Entry-Level,Masters,92101
+Project Manager,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,167365
+Data Scientist,Karachi,"Java, Spring",Entry-Level,Bachelors,105961
+UI/UX Designer,Karachi,"Python, SQL",Executive,Masters,799317
+Data Analyst,Faisalabad,"Python, Machine Learning",Entry-Level,Masters,105619
+Data Analyst,Faisalabad,"Python, SQL",Mid-Level,Bachelors,145006
+Data Scientist,Islamabad,"HTML, CSS, React",Senior,Bachelors,306759
+Data Scientist,Karachi,"Java, Spring",Senior,Bachelors,355973
+Data Scientist,Peshawar,"Agile, Scrum, Excel",Entry-Level,Bachelors,96738
+Web Developer,Lahore,"Java, Spring",Senior,Masters,358369
+Machine Learning Engineer,Lahore,"HTML, CSS, React",Mid-Level,Bachelors,152443
+Data Analyst,Faisalabad,"Java, Spring",Mid-Level,Bachelors,162316
+Web Developer,Islamabad,"Python, AWS, Pandas",Entry-Level,Bachelors,85159
+Data Scientist,Lahore,"Java, Spring",Entry-Level,PhD,114567
+Data Analyst,Karachi,"HTML, CSS, React",Senior,Diploma,384034
+Web Developer,Faisalabad,"Figma, Adobe XD",Mid-Level,Bachelors,159553
+Machine Learning Engineer,Peshawar,"Python, AWS, Pandas",Mid-Level,Masters,234137
+Web Developer,Faisalabad,"Java, Spring",Senior,Bachelors,426819
+Machine Learning Engineer,Peshawar,"Python, Machine Learning",Senior,Bachelors,375180
+Data Scientist,Faisalabad,"Python, Machine Learning",Entry-Level,Masters,109343
+Machine Learning Engineer,Faisalabad,"Java, Spring",Mid-Level,PhD,124686
+Data Analyst,Faisalabad,"Figma, Adobe XD",Entry-Level,Diploma,106172
+Data Scientist,Peshawar,"Agile, Scrum, Excel",Senior,Bachelors,255730
+Data Analyst,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,152006
+Project Manager,Faisalabad,"Python, Machine Learning",Executive,Masters,729343
+Software Engineer,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,77033
+Machine Learning Engineer,Islamabad,"Java, Spring",Entry-Level,Bachelors,96902
+Software Engineer,Islamabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,104571
+Software Engineer,Islamabad,"Python, AWS, Pandas",Entry-Level,Masters,75408
+Machine Learning Engineer,Peshawar,"Python, SQL",Entry-Level,Bachelors,116739
+Data Scientist,Peshawar,"Python, Machine Learning",Executive,Bachelors,659087
+Project Manager,Lahore,"Java, Spring",Entry-Level,PhD,77420
+Data Analyst,Islamabad,"HTML, CSS, React",Entry-Level,Bachelors,76351
+Web Developer,Islamabad,"Figma, Adobe XD",Senior,Bachelors,
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,148202
+Web Developer,Peshawar,"Java, Spring",Senior,Bachelors,258876
+Data Analyst,Islamabad,"HTML, CSS, React",Entry-Level,Bachelors,
+Machine Learning Engineer,Lahore,"Figma, Adobe XD",Mid-Level,Bachelors,181692
+Project Manager,Lahore,"Figma, Adobe XD",Entry-Level,Masters,
+Web Developer,Islamabad,"Java, Spring",Entry-Level,Bachelors,98847
+UI/UX Designer,Peshawar,"Python, AWS, Pandas",Executive,Diploma,496233
+Data Scientist,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,78814
+Data Analyst,Faisalabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,145095
+Data Analyst,Lahore,"Figma, Adobe XD",Mid-Level,Bachelors,158724
+Web Developer,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,169241
+Data Scientist,Karachi,"Python, SQL",Senior,Masters,368248
+Data Scientist,Peshawar,"Figma, Adobe XD",Entry-Level,Bachelors,107893
+Machine Learning Engineer,Islamabad,"Figma, Adobe XD",Mid-Level,Bachelors,188379
+UI/UX Designer,Peshawar,"HTML, CSS, React",Executive,Masters,479709
+Machine Learning Engineer,Peshawar,"Agile, Scrum, Excel",Mid-Level,PhD,
+Machine Learning Engineer,Peshawar,"Python, AWS, Pandas",Executive,Masters,450363
+Machine Learning Engineer,Peshawar,"Figma, Adobe XD",Entry-Level,Bachelors,63373
+Machine Learning Engineer,Faisalabad,"Python, AWS, Pandas",Mid-Level,Masters,
+Machine Learning Engineer,Faisalabad,"Python, SQL",Entry-Level,Bachelors,83741
+Project Manager,Lahore,"HTML, CSS, React",Senior,Bachelors,382447
+Data Scientist,Karachi,"Java, Spring",Executive,Bachelors,824416
+Machine Learning Engineer,Peshawar,"Python, AWS, Pandas",Entry-Level,Bachelors,105541
+Data Scientist,Lahore,"Figma, Adobe XD",Mid-Level,Bachelors,235657
+Data Scientist,Karachi,"Python, SQL",Entry-Level,Bachelors,61447
+Software Engineer,Islamabad,"Python, Machine Learning",Mid-Level,Masters,224428
+Project Manager,Faisalabad,"Python, SQL",Mid-Level,Bachelors,242035
+Machine Learning Engineer,Karachi,"Python, SQL",Executive,Bachelors,704822
+Data Analyst,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,219708
+Web Developer,Karachi,"Java, Spring",Mid-Level,PhD,246244
+UI/UX Designer,Faisalabad,"Python, Machine Learning",Entry-Level,Bachelors,79567
+Data Analyst,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,74139
+Project Manager,Lahore,"Agile, Scrum, Excel",Entry-Level,Masters,106525
+Web Developer,Peshawar,"Python, AWS, Pandas",Entry-Level,Masters,98230
+Project Manager,Karachi,"Python, SQL",Senior,Bachelors,253159
+Data Scientist,Karachi,"HTML, CSS, React",Mid-Level,Masters,132205
+Web Developer,Islamabad,"HTML, CSS, React",Mid-Level,Masters,240243
+Data Scientist,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Masters,111934
+Data Analyst,Karachi,"Python, AWS, Pandas",Senior,Bachelors,398137
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Senior,Masters,271638
+Web Developer,Karachi,"Python, AWS, Pandas",Entry-Level,Bachelors,97688
+Web Developer,Lahore,"Python, Machine Learning",Senior,Bachelors,427583
+Machine Learning Engineer,Peshawar,"Java, Spring",Mid-Level,Bachelors,142692
+Project Manager,Karachi,"Python, Machine Learning",Entry-Level,Bachelors,115476
+Machine Learning Engineer,Faisalabad,"Figma, Adobe XD",Mid-Level,Bachelors,143862
+Project Manager,Lahore,"Figma, Adobe XD",Mid-Level,Masters,210396
+Machine Learning Engineer,Karachi,"Java, Spring",Entry-Level,Bachelors,109928
+Data Scientist,Islamabad,"Agile, Scrum, Excel",Executive,Bachelors,620635
+Web Developer,Peshawar,"Java, Spring",Senior,Bachelors,298940
+Data Analyst,Karachi,"HTML, CSS, React",Mid-Level,Bachelors,124926
+Project Manager,Lahore,"Figma, Adobe XD",Mid-Level,Diploma,211299
+Project Manager,Islamabad,"Python, SQL",Mid-Level,Bachelors,123969
+Data Analyst,Lahore,"Python, SQL",Mid-Level,Bachelors,155733
+Machine Learning Engineer,Lahore,"Agile, Scrum, Excel",Mid-Level,Bachelors,189855
+Project Manager,Islamabad,"HTML, CSS, React",Entry-Level,Bachelors,68080
+UI/UX Designer,Lahore,"Python, Machine Learning",Mid-Level,Bachelors,159876
+Data Scientist,Islamabad,"HTML, CSS, React",Senior,Masters,404536
+Web Developer,Karachi,"Python, SQL",Mid-Level,Diploma,
+Data Analyst,Islamabad,"Python, SQL",Entry-Level,Bachelors,98862
+Web Developer,Islamabad,"Figma, Adobe XD",Senior,Masters,311497
+UI/UX Designer,Peshawar,"HTML, CSS, React",Entry-Level,Masters,118870
+Project Manager,Islamabad,"HTML, CSS, React",Entry-Level,Masters,81158
+Project Manager,Islamabad,"Python, SQL",Entry-Level,Bachelors,100460
+UI/UX Designer,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,246378
+Data Analyst,Peshawar,"Agile, Scrum, Excel",Senior,Bachelors,337980
+Data Scientist,Faisalabad,"Python, AWS, Pandas",Mid-Level,Masters,203829
+Software Engineer,Karachi,"Agile, Scrum, Excel",Entry-Level,Masters,80519
+Data Analyst,Karachi,"HTML, CSS, React",Senior,Bachelors,
+Software Engineer,Faisalabad,"Agile, Scrum, Excel",Senior,Bachelors,386694
+UI/UX Designer,Islamabad,"Python, SQL",Senior,PhD,382450
+Machine Learning Engineer,Lahore,"Python, SQL",Entry-Level,Masters,114353
+Software Engineer,Peshawar,"HTML, CSS, React",Mid-Level,Diploma,215598
+Data Scientist,Lahore,"HTML, CSS, React",Executive,Masters,675414
+Machine Learning Engineer,Faisalabad,"Python, AWS, Pandas",Senior,Bachelors,289255
+Software Engineer,Karachi,"Python, AWS, Pandas",Entry-Level,Bachelors,60446
+UI/UX Designer,Karachi,"Figma, Adobe XD",Entry-Level,Masters,96683
+Machine Learning Engineer,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,199762
+UI/UX Designer,Karachi,"Python, Machine Learning",Executive,Bachelors,844485
+Software Engineer,Karachi,"Agile, Scrum, Excel",Mid-Level,Masters,216837
+UI/UX Designer,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,233779
+Data Scientist,Peshawar,"Java, Spring",Entry-Level,Masters,91480
+Software Engineer,Faisalabad,"Figma, Adobe XD",Mid-Level,Bachelors,221710
+Software Engineer,Karachi,"Java, Spring",Senior,Diploma,377466
+Software Engineer,Karachi,"Python, SQL",Mid-Level,Bachelors,226643
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Senior,Bachelors,393704
+Data Analyst,Islamabad,"Agile, Scrum, Excel",Executive,Masters,622409
+Data Analyst,Islamabad,"HTML, CSS, React",Entry-Level,Bachelors,119174
+Data Scientist,Islamabad,"Java, Spring",Mid-Level,Masters,123121
+Machine Learning Engineer,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Masters,92954
+UI/UX Designer,Karachi,"Python, SQL",Senior,Bachelors,444454
+Project Manager,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,145491
+Software Engineer,Faisalabad,"Python, Machine Learning",Mid-Level,Bachelors,179222
+UI/UX Designer,Islamabad,"Figma, Adobe XD",Senior,Bachelors,388421
+Software Engineer,Lahore,"Agile, Scrum, Excel",Mid-Level,PhD,234250
+Data Scientist,Karachi,"Agile, Scrum, Excel",Executive,Masters,597525
+Software Engineer,Islamabad,"Python, Machine Learning",Mid-Level,Masters,218581
+Data Analyst,Lahore,"Agile, Scrum, Excel",Entry-Level,Masters,62032
+Project Manager,Lahore,"Python, SQL",Mid-Level,Bachelors,236547
+Web Developer,Peshawar,"Python, SQL",Senior,PhD,333791
+Software Engineer,Karachi,"Python, Machine Learning",Mid-Level,Masters,164331
+UI/UX Designer,Lahore,"Figma, Adobe XD",Senior,Masters,429047
+Data Analyst,Islamabad,"HTML, CSS, React",Executive,Masters,736647
+Web Developer,Peshawar,"Java, Spring",Entry-Level,Bachelors,61881
+Project Manager,Karachi,"HTML, CSS, React",Executive,Masters,798984
+Web Developer,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,61630
+Data Analyst,Islamabad,"Java, Spring",Entry-Level,Bachelors,80789
+Machine Learning Engineer,Lahore,"Python, Machine Learning",Entry-Level,Bachelors,82523
+Machine Learning Engineer,Lahore,"Python, Machine Learning",Senior,Diploma,264175
+Web Developer,Islamabad,"Figma, Adobe XD",Mid-Level,Masters,186706
+Data Scientist,Lahore,"Java, Spring",Entry-Level,Masters,108920
+UI/UX Designer,Peshawar,"Python, SQL",Mid-Level,Masters,229021
+UI/UX Designer,Karachi,"Java, Spring",Mid-Level,Bachelors,244062
+Web Developer,Peshawar,"Agile, Scrum, Excel",Entry-Level,PhD,112410
+Software Engineer,Lahore,"Python, SQL",Senior,Bachelors,297645
+Software Engineer,Faisalabad,"Python, AWS, Pandas",Senior,Bachelors,273283
+UI/UX Designer,Karachi,"Python, AWS, Pandas",Mid-Level,Bachelors,130068
+UI/UX Designer,Karachi,"Python, AWS, Pandas",Executive,Masters,731366
+Machine Learning Engineer,Islamabad,"Python, Machine Learning",Mid-Level,Masters,220766
+Data Scientist,Islamabad,"Java, Spring",Executive,Bachelors,816648
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,146206
+Software Engineer,Karachi,"HTML, CSS, React",Mid-Level,Masters,248180
+UI/UX Designer,Faisalabad,"Figma, Adobe XD",Entry-Level,Bachelors,83963
+Machine Learning Engineer,Islamabad,"HTML, CSS, React",Senior,Masters,250515
+Project Manager,Islamabad,"Python, AWS, Pandas",Mid-Level,Diploma,140666
+Machine Learning Engineer,Karachi,"Figma, Adobe XD",Entry-Level,Bachelors,66901
+Software Engineer,Peshawar,"Agile, Scrum, Excel",Entry-Level,Bachelors,111937
+Software Engineer,Lahore,"HTML, CSS, React",Mid-Level,Masters,234817
+Machine Learning Engineer,Islamabad,"Java, Spring",Mid-Level,Masters,241025
+Data Analyst,Islamabad,"Java, Spring",Senior,Bachelors,
+Web Developer,Peshawar,"HTML, CSS, React",Senior,Diploma,277856
+Software Engineer,Peshawar,"Python, AWS, Pandas",Entry-Level,Bachelors,68263
+Machine Learning Engineer,Faisalabad,"Java, Spring",Senior,Bachelors,405234
+UI/UX Designer,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Masters,119397
+Machine Learning Engineer,Lahore,"Python, SQL",Senior,Masters,257987
+Data Scientist,Lahore,"Python, AWS, Pandas",Senior,Bachelors,443604
+Web Developer,Karachi,"Agile, Scrum, Excel",Mid-Level,,134758
+Project Manager,Faisalabad,"Figma, Adobe XD",Senior,Bachelors,384404
+Data Analyst,Islamabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,235614
+Project Manager,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,123178
+Web Developer,Islamabad,"Figma, Adobe XD",Senior,Masters,259873
+Web Developer,Peshawar,"Python, AWS, Pandas",Mid-Level,,122176
+Web Developer,Faisalabad,"Java, Spring",Mid-Level,Bachelors,223306
+Project Manager,Peshawar,"Python, SQL",Mid-Level,Bachelors,153654
+UI/UX Designer,Lahore,"Python, AWS, Pandas",Senior,Masters,255033
+Web Developer,Lahore,"Python, AWS, Pandas",Mid-Level,Masters,146627
+Machine Learning Engineer,Karachi,"Java, Spring",Entry-Level,Masters,114526
+Project Manager,Faisalabad,"Python, Machine Learning",Senior,Bachelors,359756
+Web Developer,Peshawar,"Java, Spring",Senior,Masters,250066
+Machine Learning Engineer,Islamabad,"Figma, Adobe XD",Entry-Level,Bachelors,109459
+UI/UX Designer,Lahore,"Java, Spring",Entry-Level,Masters,79800
+Data Scientist,Lahore,"Java, Spring",Entry-Level,PhD,86910
+UI/UX Designer,Islamabad,"Python, SQL",Mid-Level,Bachelors,131984
+Web Developer,Peshawar,"Java, Spring",Mid-Level,Masters,209312
+Project Manager,Peshawar,"Python, AWS, Pandas",Senior,Bachelors,288498
+Software Engineer,Faisalabad,"Python, SQL",Mid-Level,Bachelors,203291
+Web Developer,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,127135
+Software Engineer,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,120320
+Machine Learning Engineer,Lahore,"Python, SQL",Senior,Bachelors,430108
+Data Scientist,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,214171
+Data Analyst,Peshawar,"HTML, CSS, React",Executive,Bachelors,758474
+UI/UX Designer,Islamabad,"Python, SQL",Mid-Level,Masters,175913
+Data Scientist,Peshawar,"Python, SQL",Entry-Level,Bachelors,70878
+Web Developer,Lahore,"Python, Machine Learning",Mid-Level,Bachelors,141889
+Software Engineer,Peshawar,"Python, AWS, Pandas",Mid-Level,Masters,215849
+UI/UX Designer,Karachi,"Figma, Adobe XD",Mid-Level,Bachelors,218071
+Software Engineer,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,101235
+Project Manager,Islamabad,"Agile, Scrum, Excel",Entry-Level,Masters,78931
+Software Engineer,Karachi,"Python, SQL",Senior,Bachelors,413639
+Project Manager,Lahore,"Java, Spring",Entry-Level,Bachelors,60336
+Machine Learning Engineer,Islamabad,"Figma, Adobe XD",Senior,Bachelors,292598
+UI/UX Designer,Karachi,"HTML, CSS, React",Entry-Level,PhD,79363
+UI/UX Designer,Karachi,"Java, Spring",Mid-Level,Masters,161777
+Data Analyst,Lahore,"Java, Spring",Mid-Level,Masters,166250
+Web Developer,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,193034
+Project Manager,Karachi,"Python, AWS, Pandas",Mid-Level,Bachelors,224940
+Data Analyst,Karachi,"Python, SQL",Entry-Level,Bachelors,108400
+Software Engineer,Islamabad,"Python, SQL",Entry-Level,Masters,76279
+Software Engineer,Peshawar,"Python, SQL",Mid-Level,Bachelors,169346
+Data Analyst,Lahore,"Python, SQL",Mid-Level,Bachelors,122537
+UI/UX Designer,Lahore,"Agile, Scrum, Excel",Executive,Bachelors,510282
+Software Engineer,Faisalabad,"Python, SQL",Senior,Bachelors,381870
+Machine Learning Engineer,Faisalabad,"Agile, Scrum, Excel",Senior,Diploma,257601
+Machine Learning Engineer,Lahore,"Agile, Scrum, Excel",Senior,Bachelors,275363
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,
+Project Manager,Islamabad,"Python, SQL",Entry-Level,Bachelors,68519
+Project Manager,Lahore,"Python, Machine Learning",Executive,,716907
+Data Analyst,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,168443
+Project Manager,Lahore,"Java, Spring",Mid-Level,Bachelors,135029
+UI/UX Designer,Peshawar,"Agile, Scrum, Excel",Entry-Level,Masters,61134
+UI/UX Designer,Karachi,"Figma, Adobe XD",Mid-Level,Masters,199443
+Project Manager,Lahore,"Figma, Adobe XD",Mid-Level,Bachelors,176997
+Machine Learning Engineer,Karachi,"HTML, CSS, React",Senior,Bachelors,382201
+Project Manager,Faisalabad,"Figma, Adobe XD",Mid-Level,Bachelors,234456
+UI/UX Designer,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,182559
+Data Scientist,Lahore,"Figma, Adobe XD",Executive,Bachelors,594587
+Web Developer,Peshawar,"Java, Spring",Entry-Level,Bachelors,65592
+Software Engineer,Faisalabad,"Java, Spring",Mid-Level,Bachelors,128635
+Data Scientist,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,112495
+Project Manager,Faisalabad,"Python, SQL",Senior,Masters,318469
+Machine Learning Engineer,Islamabad,"Python, AWS, Pandas",Executive,Diploma,605976
+Data Analyst,Karachi,"Python, Machine Learning",Entry-Level,Masters,70997
+Project Manager,Islamabad,"Agile, Scrum, Excel",Senior,Bachelors,340436
+Machine Learning Engineer,Lahore,"Python, Machine Learning",Entry-Level,Bachelors,116830
+Web Developer,Peshawar,"Python, SQL",Executive,Diploma,455636
+Project Manager,Faisalabad,"Figma, Adobe XD",Senior,Bachelors,381965
+UI/UX Designer,Karachi,"Figma, Adobe XD",Senior,Bachelors,349694
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Entry-Level,Bachelors,88684
+Machine Learning Engineer,Lahore,"Python, SQL",Executive,Masters,733816
+Machine Learning Engineer,Faisalabad,"Agile, Scrum, Excel",Senior,Masters,270863
+Machine Learning Engineer,Karachi,"Python, AWS, Pandas",Mid-Level,Bachelors,219564
+Web Developer,Lahore,"Python, SQL",Senior,Bachelors,318968
+Project Manager,Faisalabad,"HTML, CSS, React",Entry-Level,Diploma,93885
+Web Developer,Peshawar,"Java, Spring",Senior,Bachelors,251515
+Software Engineer,Lahore,"Python, AWS, Pandas",Entry-Level,Masters,95596
+Software Engineer,Lahore,"Python, AWS, Pandas",Senior,Masters,395677
+Project Manager,Peshawar,"Agile, Scrum, Excel",Mid-Level,Masters,149978
+UI/UX Designer,Islamabad,"Python, Machine Learning",Entry-Level,Bachelors,107764
+Web Developer,Karachi,"HTML, CSS, React",Entry-Level,Bachelors,110799
+Data Analyst,Islamabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,73878
+Machine Learning Engineer,Faisalabad,"Python, SQL",Mid-Level,Masters,168287
+Machine Learning Engineer,Peshawar,"Python, SQL",Mid-Level,PhD,174745
+Project Manager,Islamabad,"Python, SQL",Mid-Level,Bachelors,230168
+UI/UX Designer,Lahore,"Python, SQL",Entry-Level,Bachelors,66771
+Software Engineer,Faisalabad,"Python, Machine Learning",Entry-Level,PhD,76526
+Software Engineer,Faisalabad,"HTML, CSS, React",Senior,Masters,304962
+Machine Learning Engineer,Islamabad,"Figma, Adobe XD",Entry-Level,Masters,91923
+Project Manager,Islamabad,"Java, Spring",Executive,Bachelors,642537
+Web Developer,Peshawar,"Python, Machine Learning",Senior,Bachelors,251577
+Software Engineer,Karachi,"Python, Machine Learning",Mid-Level,Masters,165256
+Web Developer,Islamabad,"Figma, Adobe XD",Mid-Level,Masters,210633
+UI/UX Designer,Islamabad,"Figma, Adobe XD",Senior,Bachelors,
+Software Engineer,Lahore,"Java, Spring",Entry-Level,Bachelors,103391
+Software Engineer,Faisalabad,"Java, Spring",Entry-Level,Bachelors,116221
+Data Scientist,Karachi,"Figma, Adobe XD",Entry-Level,Bachelors,113664
+Software Engineer,Lahore,"Python, SQL",Senior,Bachelors,311957
+Data Analyst,Peshawar,"Python, Machine Learning",Entry-Level,Diploma,91027
+Project Manager,Peshawar,"Agile, Scrum, Excel",Mid-Level,Bachelors,238843
+Project Manager,Islamabad,"Java, Spring",Executive,Masters,637535
+Web Developer,Islamabad,"Java, Spring",Senior,Bachelors,444844
+UI/UX Designer,Peshawar,"Figma, Adobe XD",Mid-Level,Masters,232050
+Software Engineer,Islamabad,"HTML, CSS, React",Entry-Level,Diploma,95554
+Data Analyst,Karachi,"Agile, Scrum, Excel",Senior,Bachelors,251462
+Web Developer,Islamabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,229975
+Data Scientist,Faisalabad,"Java, Spring",Entry-Level,Bachelors,63791
+Web Developer,Islamabad,"Python, SQL",Entry-Level,Bachelors,85864
+Web Developer,Lahore,"HTML, CSS, React",Executive,Masters,556379
+Software Engineer,Karachi,"Agile, Scrum, Excel",Mid-Level,PhD,146270
+Data Scientist,Lahore,"Java, Spring",Senior,Bachelors,425486
+Web Developer,Lahore,"Agile, Scrum, Excel",Senior,Bachelors,331010
+Data Analyst,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,233857
+Data Analyst,Karachi,"HTML, CSS, React",Mid-Level,Masters,127452
+Project Manager,Karachi,"HTML, CSS, React",Mid-Level,Bachelors,161486
+Data Scientist,Karachi,"Python, AWS, Pandas",Mid-Level,Bachelors,134859
+Data Scientist,Karachi,"Python, Machine Learning",Mid-Level,Masters,147236
+Project Manager,Karachi,"Python, AWS, Pandas",Senior,Masters,304460
+Web Developer,Faisalabad,"Figma, Adobe XD",Mid-Level,Bachelors,152083
+Data Scientist,Islamabad,"Figma, Adobe XD",Senior,Masters,404546
+Data Analyst,Lahore,"Java, Spring",Mid-Level,Bachelors,231462
+Data Analyst,Karachi,"HTML, CSS, React",Mid-Level,Bachelors,136663
+Software Engineer,Islamabad,"Python, Machine Learning",Mid-Level,Masters,213076
+Data Scientist,Islamabad,"Python, Machine Learning",Mid-Level,Masters,238665
+Web Developer,Lahore,"Agile, Scrum, Excel",Senior,Bachelors,366582
+Project Manager,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,118226
+Project Manager,Peshawar,"Python, AWS, Pandas",Mid-Level,Bachelors,150564
+Web Developer,Peshawar,"Python, Machine Learning",Entry-Level,Bachelors,117002
+UI/UX Designer,Islamabad,"Python, AWS, Pandas",Mid-Level,Bachelors,179095
+Machine Learning Engineer,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,189517
+Software Engineer,Peshawar,"Agile, Scrum, Excel",Mid-Level,Bachelors,141153
+Project Manager,Islamabad,"HTML, CSS, React",Executive,Masters,754169
+Data Scientist,Faisalabad,"Python, AWS, Pandas",Mid-Level,Masters,130553
+Software Engineer,Peshawar,"Python, SQL",Senior,Masters,
+Data Scientist,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,215381
+UI/UX Designer,Islamabad,"Python, Machine Learning",Mid-Level,Diploma,126135
+Data Analyst,Karachi,"Python, Machine Learning",Entry-Level,Masters,117767
+Software Engineer,Faisalabad,"Python, AWS, Pandas",Entry-Level,Masters,88054
+Project Manager,Karachi,"HTML, CSS, React",Mid-Level,Masters,244588
+Software Engineer,Lahore,"Agile, Scrum, Excel",Mid-Level,PhD,199267
+Software Engineer,Karachi,"Agile, Scrum, Excel",Entry-Level,Bachelors,105397
+Software Engineer,Karachi,"Figma, Adobe XD",Entry-Level,Bachelors,73233
+Machine Learning Engineer,Peshawar,"Python, Machine Learning",Entry-Level,Masters,105669
+Software Engineer,Islamabad,"Java, Spring",Executive,Masters,838681
+Data Scientist,Faisalabad,"Figma, Adobe XD",Mid-Level,Masters,231971
+Data Analyst,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,173687
+UI/UX Designer,Faisalabad,"HTML, CSS, React",Entry-Level,Bachelors,85074
+Web Developer,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,227615
+Software Engineer,Lahore,"HTML, CSS, React",Entry-Level,PhD,98599
+Project Manager,Karachi,"Figma, Adobe XD",Entry-Level,Bachelors,85832
+Software Engineer,Peshawar,"Python, Machine Learning",Mid-Level,Bachelors,181587
+Project Manager,Islamabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,80706
+Data Scientist,Lahore,"Python, AWS, Pandas",Entry-Level,Bachelors,73682
+Project Manager,Karachi,"HTML, CSS, React",Entry-Level,Masters,86762
+Web Developer,Faisalabad,"Python, Machine Learning",Entry-Level,Masters,83383
+Data Analyst,Lahore,"Java, Spring",Entry-Level,Masters,118160
+Project Manager,Lahore,"HTML, CSS, React",Mid-Level,Bachelors,193580
+Project Manager,Karachi,"Figma, Adobe XD",Senior,Masters,398868
+Data Analyst,Lahore,"Java, Spring",Mid-Level,Bachelors,129615
+Web Developer,Faisalabad,"Java, Spring",Mid-Level,Masters,233338
+Software Engineer,Lahore,"Python, SQL",Entry-Level,Bachelors,105159
+Project Manager,Faisalabad,"Agile, Scrum, Excel",Executive,Bachelors,453681
+Data Analyst,Karachi,"HTML, CSS, React",Mid-Level,Masters,180519
+Data Scientist,Islamabad,"Java, Spring",Entry-Level,PhD,97531
+Data Analyst,Lahore,"Python, SQL",Mid-Level,Bachelors,191117
+Data Scientist,Islamabad,"Figma, Adobe XD",Entry-Level,Masters,117616
+Web Developer,Faisalabad,"Python, Machine Learning",Mid-Level,Bachelors,154782
+Software Engineer,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,205709
+Data Analyst,Peshawar,"Python, AWS, Pandas",Senior,Bachelors,363758
+UI/UX Designer,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,228939
+UI/UX Designer,Lahore,"Java, Spring",Senior,Bachelors,433163
+Machine Learning Engineer,Islamabad,"Python, AWS, Pandas",Executive,Bachelors,545864
+Project Manager,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,71382
+Web Developer,Karachi,"Python, AWS, Pandas",Entry-Level,PhD,72580
+Data Analyst,Islamabad,"Python, AWS, Pandas",Mid-Level,Bachelors,246093
+UI/UX Designer,Peshawar,"Python, AWS, Pandas",Mid-Level,Masters,204284
+Project Manager,Peshawar,"Python, SQL",Mid-Level,Bachelors,199558
+UI/UX Designer,Faisalabad,"Java, Spring",Executive,Masters,843052
+Data Analyst,Lahore,"Agile, Scrum, Excel",Senior,Bachelors,
+Data Scientist,Islamabad,"Java, Spring",Mid-Level,Bachelors,201422
+Data Analyst,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,240363
+Machine Learning Engineer,Islamabad,"HTML, CSS, React",Senior,Bachelors,287425
+Data Analyst,Lahore,"HTML, CSS, React",Executive,Bachelors,706681
+Data Analyst,Peshawar,"Figma, Adobe XD",Senior,Masters,424326
+Machine Learning Engineer,Karachi,"Python, AWS, Pandas",Entry-Level,Masters,63359
+Web Developer,Peshawar,"Figma, Adobe XD",Mid-Level,Masters,157419
+Data Analyst,Faisalabad,"Python, SQL",Entry-Level,Masters,95944
+Machine Learning Engineer,Karachi,"HTML, CSS, React",Entry-Level,Bachelors,94019
+Project Manager,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,98134
+Data Scientist,Lahore,"Java, Spring",Mid-Level,Bachelors,156634
+Data Scientist,Karachi,"Python, AWS, Pandas",Mid-Level,Bachelors,202291
+Data Analyst,Faisalabad,"Python, Machine Learning",Entry-Level,Bachelors,66226
+Web Developer,Lahore,"Agile, Scrum, Excel",Mid-Level,Bachelors,235303
+Web Developer,Peshawar,"Python, AWS, Pandas",Mid-Level,Bachelors,176063
+Project Manager,Lahore,"Figma, Adobe XD",Mid-Level,Bachelors,142394
+Data Analyst,Islamabad,"Figma, Adobe XD",Entry-Level,Masters,115021
+Data Scientist,Lahore,"Agile, Scrum, Excel",Mid-Level,Masters,223246
+Web Developer,Lahore,"Figma, Adobe XD",Senior,,408029
+Data Analyst,Islamabad,"HTML, CSS, React",Entry-Level,PhD,74330
+UI/UX Designer,Faisalabad,"Python, SQL",Entry-Level,Diploma,64891
+Web Developer,Faisalabad,"Java, Spring",Mid-Level,Bachelors,160222
+Machine Learning Engineer,Lahore,"Python, SQL",Executive,Bachelors,703017
+UI/UX Designer,Islamabad,"Python, AWS, Pandas",Mid-Level,Bachelors,243664
+Web Developer,Islamabad,"Java, Spring",Mid-Level,PhD,140955
+Data Scientist,Peshawar,"Java, Spring",Mid-Level,Masters,230674
+Software Engineer,Faisalabad,"Python, SQL",Mid-Level,Bachelors,223533
+UI/UX Designer,Karachi,"Agile, Scrum, Excel",Entry-Level,Bachelors,119838
+Project Manager,Faisalabad,"Java, Spring",Mid-Level,Bachelors,236925
+Project Manager,Faisalabad,"Python, SQL",Executive,Bachelors,655232
+Data Scientist,Peshawar,"Java, Spring",Mid-Level,Bachelors,247775
+Web Developer,Karachi,"Python, Machine Learning",Senior,Masters,333981
+Data Analyst,Peshawar,"Agile, Scrum, Excel",Senior,Masters,303639
+Web Developer,Karachi,"HTML, CSS, React",Entry-Level,Masters,108003
+Data Scientist,Lahore,"Java, Spring",Executive,Masters,573777
+Project Manager,Karachi,"Python, Machine Learning",Entry-Level,Masters,104523
+Web Developer,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,183108
+Project Manager,Faisalabad,"HTML, CSS, React",Entry-Level,Masters,103919
+UI/UX Designer,Karachi,"Python, AWS, Pandas",Entry-Level,Bachelors,76567
+Data Analyst,Karachi,"Java, Spring",Mid-Level,Masters,136709
+UI/UX Designer,Islamabad,"Python, SQL",Entry-Level,Bachelors,63358
+Project Manager,Faisalabad,"Java, Spring",Mid-Level,Masters,180824
+Project Manager,Lahore,"Python, Machine Learning",Mid-Level,Bachelors,160542
+Software Engineer,Peshawar,"HTML, CSS, React",Entry-Level,Bachelors,115949
+Software Engineer,Lahore,"Java, Spring",Entry-Level,Bachelors,70988
+UI/UX Designer,Faisalabad,"Python, SQL",Mid-Level,Bachelors,199788
+Machine Learning Engineer,Karachi,"Python, AWS, Pandas",Mid-Level,Masters,141316
+UI/UX Designer,Karachi,"Java, Spring",Senior,Masters,257951
+Software Engineer,Faisalabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,204698
+Project Manager,Karachi,"Python, AWS, Pandas",Senior,Bachelors,269065
+Data Scientist,Karachi,"Python, SQL",Mid-Level,Bachelors,150791
+UI/UX Designer,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,227766
+Project Manager,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,145216
+Data Scientist,Peshawar,"Java, Spring",Entry-Level,Masters,71241
+Data Scientist,Islamabad,"Python, SQL",Mid-Level,Bachelors,184427
+Software Engineer,Lahore,"Python, AWS, Pandas",Senior,Bachelors,432774
+UI/UX Designer,Faisalabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,182047
+Web Developer,Faisalabad,"Python, SQL",Senior,Bachelors,412947
+Data Analyst,Faisalabad,"Figma, Adobe XD",Senior,Bachelors,387126
+Software Engineer,Islamabad,"Agile, Scrum, Excel",Senior,Masters,357357
+Software Engineer,Peshawar,"Python, AWS, Pandas",Executive,Bachelors,
+Web Developer,Islamabad,"Python, Machine Learning",Mid-Level,Bachelors,170519
+Data Analyst,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,124042
+Project Manager,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,169052
+Machine Learning Engineer,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,134389
+UI/UX Designer,Peshawar,"Java, Spring",Mid-Level,Diploma,215961
+Machine Learning Engineer,Peshawar,"Python, SQL",Senior,Masters,448159
+Project Manager,Islamabad,"Figma, Adobe XD",Mid-Level,Bachelors,225058
+Software Engineer,Peshawar,"Agile, Scrum, Excel",Mid-Level,Bachelors,213715
+Data Analyst,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,77570
+Software Engineer,Faisalabad,"Python, SQL",Mid-Level,Bachelors,154754
+Data Scientist,Islamabad,"Figma, Adobe XD",Entry-Level,Masters,104724
+Software Engineer,Faisalabad,"Python, SQL",Senior,Masters,316985
+Software Engineer,Lahore,"Java, Spring",Mid-Level,Bachelors,146681
+Project Manager,Islamabad,"Python, Machine Learning",Entry-Level,Bachelors,73998
+Project Manager,Lahore,"Python, AWS, Pandas",Entry-Level,Bachelors,66305
+Project Manager,Karachi,"Agile, Scrum, Excel",Mid-Level,Masters,144704
+Machine Learning Engineer,Lahore,"Java, Spring",Mid-Level,Masters,224272
+Data Scientist,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,214913
+Project Manager,Karachi,"Java, Spring",Entry-Level,Bachelors,99763
+Data Analyst,Lahore,"Figma, Adobe XD",Mid-Level,Masters,243731
+Machine Learning Engineer,Islamabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,127493
+Web Developer,Faisalabad,"Python, AWS, Pandas",Mid-Level,Bachelors,189639
+Data Analyst,Faisalabad,"Python, SQL",Mid-Level,Bachelors,220380
+UI/UX Designer,Karachi,"Python, SQL",Mid-Level,Masters,174383
+UI/UX Designer,Karachi,"Python, Machine Learning",Entry-Level,Bachelors,62230
+Data Analyst,Islamabad,"Python, AWS, Pandas",Executive,Bachelors,749340
+Project Manager,Peshawar,"HTML, CSS, React",Mid-Level,Masters,167234
+Web Developer,Lahore,"Figma, Adobe XD",Mid-Level,Bachelors,167291
+Web Developer,Karachi,"Python, Machine Learning",Entry-Level,Bachelors,112824
+Machine Learning Engineer,Faisalabad,"HTML, CSS, React",Mid-Level,Bachelors,212868
+Web Developer,Islamabad,"Java, Spring",Entry-Level,Bachelors,64765
+UI/UX Designer,Lahore,"Figma, Adobe XD",Mid-Level,Masters,225835
+Data Scientist,Islamabad,"Java, Spring",Executive,Bachelors,483635
+Project Manager,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,167315
+Web Developer,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,106040
+Machine Learning Engineer,Karachi,"Figma, Adobe XD",Entry-Level,Masters,89523
+UI/UX Designer,Islamabad,"HTML, CSS, React",Mid-Level,Masters,221448
+Data Scientist,Islamabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,60627
+Software Engineer,Faisalabad,"Python, SQL",Entry-Level,Bachelors,71989
+Software Engineer,Faisalabad,"HTML, CSS, React",Senior,Masters,260345
+Data Scientist,Karachi,"Python, Machine Learning",Mid-Level,Bachelors,206005
+UI/UX Designer,Karachi,"Python, SQL",Entry-Level,Masters,94812
+Machine Learning Engineer,Peshawar,"Python, SQL",Executive,,823513
+Data Scientist,Faisalabad,"Python, Machine Learning",Entry-Level,Masters,105939
+Project Manager,Lahore,"Figma, Adobe XD",Executive,Bachelors,454137
+Project Manager,Islamabad,"Python, SQL",Mid-Level,Bachelors,177514
+Software Engineer,Karachi,"Python, AWS, Pandas",Senior,Masters,385639
+Web Developer,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,232524
+Machine Learning Engineer,Islamabad,"Agile, Scrum, Excel",Senior,Bachelors,379648
+Software Engineer,Peshawar,"Python, SQL",Executive,Masters,571225
+Web Developer,Faisalabad,"HTML, CSS, React",Entry-Level,Masters,114195
+Web Developer,Karachi,"Java, Spring",Executive,Bachelors,785834
+Project Manager,Islamabad,"HTML, CSS, React",Mid-Level,Bachelors,163059
+UI/UX Designer,Karachi,"Agile, Scrum, Excel",Mid-Level,Bachelors,204078
+Data Analyst,Lahore,"HTML, CSS, React",Mid-Level,Masters,162932
+UI/UX Designer,Peshawar,"Python, Machine Learning",Mid-Level,PhD,249900
+Data Analyst,Lahore,"Agile, Scrum, Excel",Entry-Level,Bachelors,85464
+Data Scientist,Karachi,"Figma, Adobe XD",Mid-Level,Bachelors,239850
+Project Manager,Karachi,"Java, Spring",Mid-Level,Masters,195986
+Web Developer,Faisalabad,"Python, Machine Learning",Senior,Bachelors,444333
+Machine Learning Engineer,Islamabad,"Figma, Adobe XD",Senior,Bachelors,383881
+Data Analyst,Islamabad,"HTML, CSS, React",Mid-Level,Diploma,229767
+UI/UX Designer,Lahore,"Agile, Scrum, Excel",Mid-Level,Bachelors,160745
+Web Developer,Peshawar,"Java, Spring",Entry-Level,Masters,118670
+Data Analyst,Islamabad,"Python, Machine Learning",Entry-Level,Bachelors,101430
+Data Analyst,Faisalabad,"Figma, Adobe XD",Entry-Level,Bachelors,61987
+Data Analyst,Lahore,"Figma, Adobe XD",Mid-Level,Masters,145625
+Machine Learning Engineer,Lahore,"Java, Spring",Entry-Level,Bachelors,85105
+Project Manager,Faisalabad,"Python, AWS, Pandas",Executive,Diploma,600823
+Machine Learning Engineer,Peshawar,"HTML, CSS, React",Mid-Level,Bachelors,176396
+Software Engineer,Faisalabad,"Java, Spring",Mid-Level,Bachelors,219227
+Web Developer,Peshawar,"Figma, Adobe XD",Mid-Level,Bachelors,238920
+Project Manager,Faisalabad,"Python, SQL",Entry-Level,Bachelors,105927
+Project Manager,Faisalabad,"Python, Machine Learning",Mid-Level,Bachelors,183927
+Project Manager,Karachi,"Java, Spring",Mid-Level,Bachelors,206226
+UI/UX Designer,Lahore,"Python, AWS, Pandas",Mid-Level,Bachelors,204719
+Project Manager,Faisalabad,"Figma, Adobe XD",Mid-Level,Bachelors,183014
+Machine Learning Engineer,Faisalabad,"HTML, CSS, React",Executive,Masters,761741
+Project Manager,Islamabad,"Figma, Adobe XD",Senior,Masters,302116
+Data Scientist,Lahore,"HTML, CSS, React",Mid-Level,Masters,174478
+Web Developer,Islamabad,"Java, Spring",Mid-Level,Bachelors,132254
+Project Manager,Lahore,"HTML, CSS, React",Mid-Level,Bachelors,175734
+Web Developer,Islamabad,"Agile, Scrum, Excel",Entry-Level,Masters,115798
+Data Scientist,Faisalabad,"Agile, Scrum, Excel",Mid-Level,Bachelors,236490
+Data Scientist,Faisalabad,"Agile, Scrum, Excel",Entry-Level,Bachelors,64668
+Web Developer,Karachi,"Python, AWS, Pandas",Mid-Level,Masters,166121
+Data Analyst,Islamabad,"Python, AWS, Pandas",Mid-Level,Masters,247386
+Software Engineer,Peshawar,"Python, SQL",Entry-Level,Bachelors,115161
+UI/UX Designer,Karachi,"Python, AWS, Pandas",Executive,Bachelors,791524
+Data Analyst,Islamabad,"Java, Spring",Executive,Masters,704043
+Data Analyst,Islamabad,"Figma, Adobe XD",Senior,Bachelors,330960
+Machine Learning Engineer,Karachi,"Figma, Adobe XD",Mid-Level,Masters,238034
+UI/UX Designer,Faisalabad,"Python, SQL",Senior,Masters,315776
+UI/UX Designer,Islamabad,"Python, AWS, Pandas",Entry-Level,Masters,105925
+Data Analyst,Faisalabad,"HTML, CSS, React",Senior,Bachelors,442454
+Project Manager,Karachi,"Python, SQL",Entry-Level,Bachelors,71460
+Machine Learning Engineer,Faisalabad,"HTML, CSS, React",Senior,Masters,352072
+Machine Learning Engineer,Lahore,"HTML, CSS, React",Entry-Level,Masters,90266
+Data Scientist,Peshawar,"Python, Machine Learning",Senior,Masters,406258
+UI/UX Designer,Islamabad,"Figma, Adobe XD",Executive,Bachelors,491115
+Data Analyst,Peshawar,"Agile, Scrum, Excel",Entry-Level,Bachelors,117703
+Data Scientist,Faisalabad,"Python, AWS, Pandas",Mid-Level,Masters,168994
+Web Developer,Islamabad,"HTML, CSS, React",Executive,Masters,791701
+Software Engineer,Faisalabad,"Python, Machine Learning",Mid-Level,,132615
+Machine Learning Engineer,Lahore,"Figma, Adobe XD",Senior,Masters,439938
